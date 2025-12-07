@@ -1,0 +1,18 @@
+# build output
+bin/
+obj/
+
+# VS stuff
+.vs/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# temp files
+*.log
+*.tmp
+*~
